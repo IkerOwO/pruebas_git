@@ -1,2 +1,5 @@
 SECCION 1:
 Hola esto es una prueba
+
+SECCION 2:
+Hola esto es la segunda seccion
